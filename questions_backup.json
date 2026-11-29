@@ -84346,5 +84346,56 @@
       "explanation": "Quanto é 49 + 47 = 96."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 63 - 28?",
+    "options": [
+      "35",
+      "42",
+      "40",
+      "25"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 63 - 28 = 35."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 38 - 37?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 38 - 37 = 1."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 37 + 90?",
+    "options": [
+      "117",
+      "129",
+      "127",
+      "126"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 37 + 90 = 127."
+    },
+    "image_url": null
   }
 ]
