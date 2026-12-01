@@ -84448,5 +84448,56 @@
       "explanation": "Quanto é 90 - 42 = 48."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 20 - 5?",
+    "options": [
+      "18",
+      "5",
+      "15",
+      "25"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 20 - 5 = 15."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 8 × 5?",
+    "options": [
+      "40",
+      "33",
+      "47",
+      "41"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Tabuada.",
+      "explanation": "Quanto é 8 × 5 = 40."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 86 - 29?",
+    "options": [
+      "59",
+      "58",
+      "57",
+      "61"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 86 - 29 = 57."
+    },
+    "image_url": null
   }
 ]
