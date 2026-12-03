@@ -84499,5 +84499,56 @@
       "explanation": "Quanto é 86 - 29 = 57."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 63 ÷ 7?",
+    "options": [
+      "8",
+      "13",
+      "4",
+      "9"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Divisão exata.",
+      "explanation": "Quanto é 63 ÷ 7 = 9."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 74 + 16?",
+    "options": [
+      "83",
+      "90",
+      "93",
+      "95"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 74 + 16 = 90."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 10 × 3?",
+    "options": [
+      "37",
+      "30",
+      "27",
+      "35"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Tabuada.",
+      "explanation": "Quanto é 10 × 3 = 30."
+    },
+    "image_url": null
   }
 ]
