@@ -84550,5 +84550,56 @@
       "explanation": "Quanto é 10 × 3 = 30."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 29 + 24?",
+    "options": [
+      "55",
+      "50",
+      "53",
+      "52"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 29 + 24 = 53."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 8 + 84?",
+    "options": [
+      "92",
+      "94",
+      "99",
+      "87"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 8 + 84 = 92."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 40 + 82?",
+    "options": [
+      "126",
+      "119",
+      "122",
+      "132"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 40 + 82 = 122."
+    },
+    "image_url": null
   }
 ]
