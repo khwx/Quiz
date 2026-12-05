@@ -84601,5 +84601,56 @@
       "explanation": "Quanto é 40 + 82 = 122."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 45 - 7?",
+    "options": [
+      "41",
+      "38",
+      "48",
+      "28"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 45 - 7 = 38."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 56 + 22?",
+    "options": [
+      "80",
+      "73",
+      "78",
+      "75"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 56 + 22 = 78."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 62 + 82?",
+    "options": [
+      "144",
+      "137",
+      "139",
+      "148"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 62 + 82 = 144."
+    },
+    "image_url": null
   }
 ]
