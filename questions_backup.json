@@ -84652,5 +84652,56 @@
       "explanation": "Quanto é 62 + 82 = 144."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 55 + 63?",
+    "options": [
+      "117",
+      "118",
+      "125",
+      "119"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 55 + 63 = 118."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 56 - 14?",
+    "options": [
+      "46",
+      "37",
+      "42",
+      "45"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 56 - 14 = 42."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 53 + 22?",
+    "options": [
+      "75",
+      "70",
+      "80",
+      "65"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 53 + 22 = 75."
+    },
+    "image_url": null
   }
 ]
