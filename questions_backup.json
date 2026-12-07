@@ -84703,5 +84703,56 @@
       "explanation": "Quanto é 53 + 22 = 75."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 82 - 5?",
+    "options": [
+      "77",
+      "73",
+      "78",
+      "82"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 82 - 5 = 77."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 5 + 36?",
+    "options": [
+      "44",
+      "41",
+      "39",
+      "45"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 5 + 36 = 41."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 2 + 79?",
+    "options": [
+      "79",
+      "71",
+      "74",
+      "81"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 2 + 79 = 81."
+    },
+    "image_url": null
   }
 ]
