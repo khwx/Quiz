@@ -84754,5 +84754,56 @@
       "explanation": "Quanto é 2 + 79 = 81."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 86 - 2?",
+    "options": [
+      "77",
+      "84",
+      "94",
+      "88"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 86 - 2 = 84."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 84 - 27?",
+    "options": [
+      "62",
+      "57",
+      "53",
+      "56"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 84 - 27 = 57."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 81 + 11?",
+    "options": [
+      "89",
+      "88",
+      "97",
+      "92"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 81 + 11 = 92."
+    },
+    "image_url": null
   }
 ]
