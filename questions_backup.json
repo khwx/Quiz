@@ -84805,5 +84805,56 @@
       "explanation": "Quanto é 81 + 11 = 92."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 35 + 60?",
+    "options": [
+      "94",
+      "95",
+      "90",
+      "105"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 35 + 60 = 95."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 31 - 2?",
+    "options": [
+      "30",
+      "34",
+      "33",
+      "29"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 31 - 2 = 29."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 77 + 13?",
+    "options": [
+      "87",
+      "100",
+      "86",
+      "90"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 77 + 13 = 90."
+    },
+    "image_url": null
   }
 ]
