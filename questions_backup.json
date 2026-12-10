@@ -84856,5 +84856,56 @@
       "explanation": "Quanto é 77 + 13 = 90."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 26 + 86?",
+    "options": [
+      "122",
+      "109",
+      "105",
+      "112"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 26 + 86 = 112."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 95 - 17?",
+    "options": [
+      "83",
+      "82",
+      "77",
+      "78"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 95 - 17 = 78."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 33 + 31?",
+    "options": [
+      "65",
+      "64",
+      "62",
+      "60"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 33 + 31 = 64."
+    },
+    "image_url": null
   }
 ]
