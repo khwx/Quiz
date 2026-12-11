@@ -84907,5 +84907,56 @@
       "explanation": "Quanto é 33 + 31 = 64."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 59 + 62?",
+    "options": [
+      "121",
+      "117",
+      "122",
+      "120"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 59 + 62 = 121."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 18 + 13?",
+    "options": [
+      "31",
+      "29",
+      "36",
+      "28"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 18 + 13 = 31."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 24 - 2?",
+    "options": [
+      "23",
+      "22",
+      "15",
+      "19"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 24 - 2 = 22."
+    },
+    "image_url": null
   }
 ]
