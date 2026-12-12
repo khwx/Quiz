@@ -84958,5 +84958,56 @@
       "explanation": "Quanto é 24 - 2 = 22."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 70 + 23?",
+    "options": [
+      "92",
+      "93",
+      "95",
+      "91"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 70 + 23 = 93."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 90 + 17?",
+    "options": [
+      "97",
+      "117",
+      "107",
+      "100"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 90 + 17 = 107."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 79 - 20?",
+    "options": [
+      "66",
+      "59",
+      "52",
+      "54"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 79 - 20 = 59."
+    },
+    "image_url": null
   }
 ]
