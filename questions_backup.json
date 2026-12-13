@@ -85009,5 +85009,56 @@
       "explanation": "Quanto é 79 - 20 = 59."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 25 - 5?",
+    "options": [
+      "10",
+      "30",
+      "20",
+      "15"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 25 - 5 = 20."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 61 + 60?",
+    "options": [
+      "120",
+      "121",
+      "123",
+      "117"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 61 + 60 = 121."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 56 - 4?",
+    "options": [
+      "52",
+      "57",
+      "48",
+      "45"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 56 - 4 = 52."
+    },
+    "image_url": null
   }
 ]
