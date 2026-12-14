@@ -85060,5 +85060,56 @@
       "explanation": "Quanto é 56 - 4 = 52."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 60 ÷ 5?",
+    "options": [
+      "19",
+      "5",
+      "14",
+      "12"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Divisão exata.",
+      "explanation": "Quanto é 60 ÷ 5 = 12."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 48 ÷ 12?",
+    "options": [
+      "5",
+      "11",
+      "4",
+      "6"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Divisão exata.",
+      "explanation": "Quanto é 48 ÷ 12 = 4."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 4 × 9?",
+    "options": [
+      "26",
+      "29",
+      "38",
+      "36"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Tabuada.",
+      "explanation": "Quanto é 4 × 9 = 36."
+    },
+    "image_url": null
   }
 ]
