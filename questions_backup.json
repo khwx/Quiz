@@ -85111,5 +85111,56 @@
       "explanation": "Quanto é 4 × 9 = 36."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 47 - 41?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "7"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 47 - 41 = 6."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 98 - 36?",
+    "options": [
+      "69",
+      "62",
+      "72",
+      "64"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 98 - 36 = 62."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 88 + 14?",
+    "options": [
+      "97",
+      "100",
+      "102",
+      "103"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 88 + 14 = 102."
+    },
+    "image_url": null
   }
 ]
