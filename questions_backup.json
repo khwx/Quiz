@@ -85162,5 +85162,56 @@
       "explanation": "Quanto é 88 + 14 = 102."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 69 - 9?",
+    "options": [
+      "50",
+      "60",
+      "53",
+      "61"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 69 - 9 = 60."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 64 - 33?",
+    "options": [
+      "31",
+      "35",
+      "24",
+      "41"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 64 - 33 = 31."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 87 + 25?",
+    "options": [
+      "113",
+      "116",
+      "117",
+      "112"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 87 + 25 = 112."
+    },
+    "image_url": null
   }
 ]
