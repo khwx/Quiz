@@ -85315,5 +85315,56 @@
       "explanation": "Quanto é 80 + 7 = 87."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 78 + 85?",
+    "options": [
+      "163",
+      "159",
+      "165",
+      "167"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 78 + 85 = 163."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 51 - 8?",
+    "options": [
+      "53",
+      "44",
+      "43",
+      "42"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 51 - 8 = 43."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 40 + 11?",
+    "options": [
+      "51",
+      "41",
+      "61",
+      "50"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 40 + 11 = 51."
+    },
+    "image_url": null
   }
 ]
