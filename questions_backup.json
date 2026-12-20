@@ -85366,5 +85366,56 @@
       "explanation": "Quanto é 40 + 11 = 51."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 23 + 53?",
+    "options": [
+      "78",
+      "71",
+      "75",
+      "76"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 23 + 53 = 76."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 5 + 9?",
+    "options": [
+      "4",
+      "7",
+      "9",
+      "14"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 5 + 9 = 14."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 77 + 17?",
+    "options": [
+      "101",
+      "98",
+      "94",
+      "89"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 77 + 17 = 94."
+    },
+    "image_url": null
   }
 ]
