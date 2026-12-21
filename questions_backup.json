@@ -85417,5 +85417,56 @@
       "explanation": "Quanto é 77 + 17 = 94."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 67 - 30?",
+    "options": [
+      "39",
+      "36",
+      "37",
+      "47"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 67 - 30 = 37."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 55 - 12?",
+    "options": [
+      "43",
+      "50",
+      "36",
+      "42"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 55 - 12 = 43."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 12 + 40?",
+    "options": [
+      "59",
+      "56",
+      "42",
+      "52"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 12 + 40 = 52."
+    },
+    "image_url": null
   }
 ]
