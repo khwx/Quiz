@@ -85468,5 +85468,56 @@
       "explanation": "Quanto é 12 + 40 = 52."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 25 + 13?",
+    "options": [
+      "41",
+      "39",
+      "38",
+      "31"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 25 + 13 = 38."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 24 ÷ 2?",
+    "options": [
+      "12",
+      "15",
+      "5",
+      "10"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Divisão exata.",
+      "explanation": "Quanto é 24 ÷ 2 = 12."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 25 - 11?",
+    "options": [
+      "11",
+      "24",
+      "19",
+      "14"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 25 - 11 = 14."
+    },
+    "image_url": null
   }
 ]
