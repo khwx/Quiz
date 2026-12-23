@@ -85519,5 +85519,56 @@
       "explanation": "Quanto é 25 - 11 = 14."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 60 + 9?",
+    "options": [
+      "69",
+      "73",
+      "62",
+      "64"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 60 + 9 = 69."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 45 + 94?",
+    "options": [
+      "144",
+      "139",
+      "142",
+      "129"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 45 + 94 = 139."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 39 + 3?",
+    "options": [
+      "37",
+      "41",
+      "47",
+      "42"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 39 + 3 = 42."
+    },
+    "image_url": null
   }
 ]
