@@ -85621,5 +85621,56 @@
       "explanation": "Quanto é 22 + 23 = 45."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 67 + 85?",
+    "options": [
+      "151",
+      "152",
+      "159",
+      "147"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 67 + 85 = 152."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 49 + 72?",
+    "options": [
+      "117",
+      "119",
+      "128",
+      "121"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 49 + 72 = 121."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 73 - 39?",
+    "options": [
+      "35",
+      "41",
+      "34",
+      "29"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 73 - 39 = 34."
+    },
+    "image_url": null
   }
 ]
