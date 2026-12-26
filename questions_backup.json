@@ -85672,5 +85672,56 @@
       "explanation": "Quanto é 73 - 39 = 34."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 72 - 31?",
+    "options": [
+      "41",
+      "37",
+      "36",
+      "46"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 72 - 31 = 41."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 11 + 41?",
+    "options": [
+      "53",
+      "48",
+      "59",
+      "52"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 11 + 41 = 52."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 13 + 91?",
+    "options": [
+      "107",
+      "114",
+      "102",
+      "104"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 13 + 91 = 104."
+    },
+    "image_url": null
   }
 ]
