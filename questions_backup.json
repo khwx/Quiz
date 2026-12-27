@@ -85723,5 +85723,56 @@
       "explanation": "Quanto é 13 + 91 = 104."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 85 - 58?",
+    "options": [
+      "27",
+      "24",
+      "30",
+      "31"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 85 - 58 = 27."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 74 + 79?",
+    "options": [
+      "149",
+      "153",
+      "158",
+      "156"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 74 + 79 = 153."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 43 + 75?",
+    "options": [
+      "118",
+      "119",
+      "111",
+      "114"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 10,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 43 + 75 = 118."
+    },
+    "image_url": null
   }
 ]
