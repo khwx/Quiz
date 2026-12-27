@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "totalQuestions": 4180,
+  "date": "2026-12-27",
+  "totalQuestions": 4201,
   "exactDuplicatesRemoved": 0,
   "exactDuplicatesFound": 0,
   "nearDuplicateGroups": 30,
-  "fuzzyPairs": 2051,
-  "templateFamilyPairs": 2903,
-  "fuzzyAffectedQuestions": 794,
+  "fuzzyPairs": 2095,
+  "templateFamilyPairs": 2944,
+  "fuzzyAffectedQuestions": 809,
   "fuzzySkippedCategories": [
     "BANDEIRAS"
   ],
@@ -176,15 +176,15 @@
     {
       "category": "MATEMATICA",
       "ids": [
-        "54e1d898-0cd3-4658-ba4c-62a3aaf60343",
-        "98b65471-43ab-4ee3-8f7d-a5ee1e2b51eb"
+        "8724bca9-2194-499d-b7e1-17a0f99a5b05",
+        "e9c3593c-5ca6-498f-83f5-123ef0cfe92d"
       ]
     },
     {
       "category": "MATEMATICA",
       "ids": [
-        "80dae14d-2066-41ac-b8f7-e5bf5ed29921",
-        "a1c3048c-175c-4129-89da-634d9f8c28b3"
+        "54e1d898-0cd3-4658-ba4c-62a3aaf60343",
+        "98b65471-43ab-4ee3-8f7d-a5ee1e2b51eb"
       ]
     }
   ]
