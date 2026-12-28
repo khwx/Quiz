@@ -85774,5 +85774,56 @@
       "explanation": "Quanto é 43 + 75 = 118."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 60 - 4?",
+    "options": [
+      "56",
+      "49",
+      "61",
+      "55"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 60 - 4 = 56."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 68 - 20?",
+    "options": [
+      "48",
+      "52",
+      "50",
+      "47"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 68 - 20 = 48."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 38 - 15?",
+    "options": [
+      "21",
+      "23",
+      "30",
+      "28"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 38 - 15 = 23."
+    },
+    "image_url": null
   }
 ]
