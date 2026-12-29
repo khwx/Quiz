@@ -85825,5 +85825,56 @@
       "explanation": "Quanto é 38 - 15 = 23."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 69 + 86?",
+    "options": [
+      "155",
+      "153",
+      "154",
+      "151"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 69 + 86 = 155."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 11 - 6?",
+    "options": [
+      "5",
+      "0",
+      "3",
+      "9"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 11 - 6 = 5."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 73 - 3?",
+    "options": [
+      "66",
+      "77",
+      "65",
+      "70"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 73 - 3 = 70."
+    },
+    "image_url": null
   }
 ]
