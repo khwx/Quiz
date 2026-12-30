@@ -85876,5 +85876,56 @@
       "explanation": "Quanto é 73 - 3 = 70."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 64 - 17?",
+    "options": [
+      "51",
+      "47",
+      "49",
+      "40"
+    ],
+    "correct_option": 1,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 64 - 17 = 47."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 51 + 74?",
+    "options": [
+      "122",
+      "121",
+      "120",
+      "125"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 51 + 74 = 125."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 96 + 64?",
+    "options": [
+      "161",
+      "162",
+      "153",
+      "160"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 96 + 64 = 160."
+    },
+    "image_url": null
   }
 ]
