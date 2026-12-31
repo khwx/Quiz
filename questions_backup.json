@@ -85927,5 +85927,56 @@
       "explanation": "Quanto é 96 + 64 = 160."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 52 - 36?",
+    "options": [
+      "6",
+      "9",
+      "18",
+      "16"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 52 - 36 = 16."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 72 - 55?",
+    "options": [
+      "22",
+      "15",
+      "24",
+      "17"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 72 - 55 = 17."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 13 + 14?",
+    "options": [
+      "27",
+      "22",
+      "26",
+      "37"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 13 + 14 = 27."
+    },
+    "image_url": null
   }
 ]
