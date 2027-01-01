@@ -85978,5 +85978,56 @@
       "explanation": "Quanto é 13 + 14 = 27."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 82 - 42?",
+    "options": [
+      "47",
+      "35",
+      "38",
+      "40"
+    ],
+    "correct_option": 3,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 82 - 42 = 40."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 57 - 51?",
+    "options": [
+      "6",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 12,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 57 - 51 = 6."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 52 + 89?",
+    "options": [
+      "141",
+      "139",
+      "142",
+      "131"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 16,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 52 + 89 = 141."
+    },
+    "image_url": null
   }
 ]
