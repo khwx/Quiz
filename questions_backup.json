@@ -86029,5 +86029,56 @@
       "explanation": "Quanto é 52 + 89 = 141."
     },
     "image_url": null
+  },
+  {
+    "text": "Quanto é 99 - 45?",
+    "options": [
+      "50",
+      "61",
+      "54",
+      "64"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 8,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 99 - 45 = 54."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 80 - 25?",
+    "options": [
+      "48",
+      "62",
+      "55",
+      "59"
+    ],
+    "correct_option": 2,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Diferença.",
+      "explanation": "Quanto é 80 - 25 = 55."
+    },
+    "image_url": null
+  },
+  {
+    "text": "Quanto é 33 + 8?",
+    "options": [
+      "41",
+      "31",
+      "38",
+      "40"
+    ],
+    "correct_option": 0,
+    "category": "MATEMATICA",
+    "age_rating": 14,
+    "metadata": {
+      "hint": "Soma simples.",
+      "explanation": "Quanto é 33 + 8 = 41."
+    },
+    "image_url": null
   }
 ]
